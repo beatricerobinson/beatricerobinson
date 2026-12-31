@@ -105,7 +105,7 @@ Built a multiplayer public health trivia application designed to support interac
 Johnson & Wales University | GPA: 3.94
 
 **Bachelor of Science — Public Health**
-
+Johnson & Wales University
 ---
 
 ## What I Bring to an Organization
